@@ -11,6 +11,7 @@ Coinbase   | Available |  Yes |    No     | ticker, order API calls
 CoinSetter | Available |  Yes |    No     | ticker, order API calls
 Huobi      | Available |  Yes |    No     | ticker, order API calls
 ITBIT      | Available |  Yes |    No     | ticker, order API calls
+Kraken     | Planned   |  No  |    No     | ticker, order API calls
 MeXbt      | Available |  Yes |    No     | ticker, order API calls
 Quoine     | Available |  Yes |    No     | ticker, order API calls
 
