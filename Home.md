@@ -1,4 +1,4 @@
-# Welcome to the **Hoko** wiki!
+# Welcome to the **Hokonui** wiki!
 
 ## Supported Exchanges ##
 
