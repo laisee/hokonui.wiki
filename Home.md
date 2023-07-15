@@ -25,4 +25,4 @@ CoinDesk   | Available |  Yes |    No     | ticker, order API calls
 
 Provider   | Status    | REST | Streaming | Comments
 ---------- | --------- | ---- | --------- | --------  
-Coinapult  | Available |  Yes |    No     | ticker, order API calls
+Coinapault  | Available |  Yes |    No     | ticker, order API calls
